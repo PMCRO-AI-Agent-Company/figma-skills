@@ -1,0 +1,13 @@
+{
+  "name": "pmcro-figma-skill",
+  "owner": {
+    "name": "Tooensure LLC"
+  },
+  "plugins": [
+    {
+      "name": "figma",
+      "source": "./plugins/figma",
+      "description": "Figma design workflow: link a file, generate designs, pull grounding context, export assets."
+    }
+  ]
+}

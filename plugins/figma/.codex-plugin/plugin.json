@@ -1,0 +1,22 @@
+{
+  "name": "figma",
+  "version": "0.1.1",
+  "description": "Figma design workflow for the Colony: setup, design generation, context grounding, asset export",
+  "author": {
+    "name": "PMCR-O / Tooensure LLC"
+  },
+  "skills": ["./skills/"],
+  "agents": [
+    "./agents/figma-design.agent.md",
+    "./agents/figma-figjam.agent.md",
+    "./agents/figma-slides.agent.md"
+  ],
+  "mcpServers": {
+    "figma": {
+      "type": "http",
+      "url": "https://mcp.figma.com/mcp"
+    }
+  },
+  "keywords": ["figma", "design", "mockup", "assets"],
+  "homepage": "https://github.com/PMCRO-AI-Agent-Company/pmcro-figma-skill"
+}
